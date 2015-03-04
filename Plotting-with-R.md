@@ -1,3 +1,8 @@
+## Accessing Experiment JSON
+Experiment data can be downloaded from the host server in JSON format using the URL:
+
+`http:/SERVERNAME/experiment?key=ACCESSKEY`
+
 ## plotting response values from a single task
 
 ```r
