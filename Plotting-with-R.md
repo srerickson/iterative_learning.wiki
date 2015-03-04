@@ -1,6 +1,6 @@
-# Instructions
+## plotting response values from a single task
 
-```
+```r
 # load jsonlite package (install if necessary)
 > library(jsonlite)
 
@@ -11,5 +11,5 @@ exp <- fromJSON(URL)$conditions
 > task_data <- exp[[3,'chains']][['1','generations']][[2,'tasks']][[1,'response_values.testing']]
 
 # plot data
-plot(task_data$x, task_data&y)
+plot(task_data$x, task_data$y)
 ```
