@@ -26,9 +26,9 @@ target_values <- exp$conditions[[3,'target_values']]
 points(target_values$x, target_values$y, col="red")
 ```
 
-### Plot Starting Value
+### Plot Starting Values
 ```r
-# add task's start values to the plot
+# add task start values to the plot
 start_values <- exp$conditions[[3,'chains']][[1,'generations']][[2,'tasks']][[1,'_start_values.testing']]
 points(start_values$x, start_values$y, col="blue")
 ```
